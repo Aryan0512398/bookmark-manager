@@ -59,7 +59,7 @@ bookmark-manager
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/bookmark-manager.git
+git clone https://github.com/Aryan0512398/bookmark-manager
 cd bookmark-manager
 ```
 
@@ -131,7 +131,7 @@ POST /api/categories
 
 ## Time Spent
 
-Approximately **7–8 hours** were spent building this project including:
+Approximately **3-4 hours** were spent building this project including:
 
 - Backend API development
 - React UI implementation
@@ -156,23 +156,21 @@ If given more time, I would add:
 
 ## Screenshots
 
-You can optionally add screenshots of your application here.
 
 Example:
 
 ```
-![App Screenshot](screenshot.png)
+<img width="1917" height="1079" alt="image" src="https://github.com/user-attachments/assets/9f35d5ae-f2bd-4c89-b2ab-3354b10141bf" />
+<img width="1918" height="1079" alt="image" src="https://github.com/user-attachments/assets/319526a6-bc14-4b53-acf4-65011471a98c" />
+
+
+https://github.com/user-attachments/assets/2b991ec4-5ef2-47c3-8da0-dd63e72d5f19
+
+
 ```
 
 ---
 
-## Author
-
-Aryan Gupta  
-Electrical Engineering  
-NIT Hamirpur
-
----
 
 ## Submission
 
@@ -180,4 +178,4 @@ This repository contains:
 
 - Full source code
 - README with setup instructions
-- Meaningful commits during development
+  
