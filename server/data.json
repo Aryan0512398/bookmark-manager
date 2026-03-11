@@ -1,0 +1,40 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Development"
+    },
+    {
+      "id": 2,
+      "name": "Design"
+    },
+    {
+      "id": 3,
+      "name": "News"
+    },
+    {
+      "id": 1773258130555,
+      "name": "Sports"
+    }
+  ],
+  "bookmarks": [
+    {
+      "id": 1,
+      "title": "GitHub com",
+      "url": "https://github.com",
+      "description": "Code hosting platform",
+      "categoryId": 1,
+      "createdAt": "2026-03-11T10:30:00Z",
+      "clicks": 1
+    },
+    {
+      "id": 2,
+      "title": "Dribbble",
+      "url": "https://dribbble.com",
+      "description": "Design inspiration",
+      "categoryId": 2,
+      "createdAt": "2026-03-11T10:35:00Z",
+      "clicks": 2
+    }
+  ]
+}
